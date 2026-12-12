@@ -32,11 +32,10 @@ function CartPage() {
               <img
                 src={item.product.image.url}
                 alt={item.product.image.alt}
-                className="rounded-4 object-fit-cover flex-shrink-0"
-                style={{ width: 90, height: 90 }}
+                className="cart-item-image rounded-4 object-fit-cover flex-shrink-0"
               />
 
-              <div className="flex-grow-1" style={{ minWidth: 120 }}>
+              <div className="cart-item-info flex-grow-1">
                 <h3 className="h4 mb-3">{item.product.title}</h3>
                 <div className="text-body-secondary">
                   ${item.product.discountedPrice.toFixed(2)}
@@ -65,7 +64,7 @@ function CartPage() {
                   </button>
                 </div>
 
-                <div className="fw-bold" style={{ minWidth: 80, textAlign: 'right' }}>
+                <div className="cart-item-total fw-bold text-end">
                   ${(item.product.discountedPrice * item.quantity).toFixed(2)}
                 </div>
 

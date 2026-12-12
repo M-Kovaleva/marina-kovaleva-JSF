@@ -34,8 +34,7 @@ function ProductPage() {
           <img
             src={product.image.url}
             alt={product.image.alt}
-            className="w-100 rounded-4 object-fit-cover"
-            style={{ maxHeight: 480 }}
+            className="product-image w-100 rounded-4 object-fit-cover"
           />
         </div>
         <div className="col-12 col-md-6">

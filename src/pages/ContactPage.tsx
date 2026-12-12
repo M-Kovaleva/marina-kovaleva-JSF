@@ -81,7 +81,7 @@ function ContactPage() {
   }
 
   return (
-    <div className="container py-4" style={{ maxWidth: '600px' }}>
+    <div className="container contact-container py-4">
       <BackLink to="/">Catalog</BackLink>
       <h1 className="h2 mb-4">Contact us</h1>
 

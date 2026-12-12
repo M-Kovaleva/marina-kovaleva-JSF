@@ -64,7 +64,6 @@ function Navbar() {
     <header>
       <nav
         className="navbar navbar-expand-lg navbar-dark"
-        style={{ backgroundColor: 'var(--bs-body-color)' }}
       >
         <div className="container-fluid py-0">
           <Link to="/" className="navbar-brand">

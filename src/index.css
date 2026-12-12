@@ -66,6 +66,7 @@ header .navbar-nav {
 
 .navbar {
   --bs-navbar-color: var(--bs-body-bg);
+  background-color: var(--bs-body-color);
 }
 
 #mobileMenu {
@@ -96,6 +97,11 @@ header .navbar-nav {
 }
 
 /* Toast */
+.cart-toast-container {
+  z-index: 1080;
+  top: 40px;
+}
+
 .toast {
   background-color: var(--bs-tertiary-bg);
   color: var(--bs-body-color);
@@ -112,6 +118,35 @@ header .navbar-nav {
 .badge-cta {
   background-color: var(--accent-red);
   color: var(--bs-body-bg);
+}
+
+/* Product page */
+.product-image {
+  max-height: 480px;
+}
+
+/* Cart page */
+.cart-item-image {
+  width: 90px;
+  height: 90px;
+}
+
+.cart-item-info {
+  min-width: 120px;
+}
+
+.cart-item-total {
+  min-width: 80px;
+}
+
+/* Contact page */
+.contact-container {
+  max-width: 600px;
+}
+
+/* Success page */
+.success-icon {
+  font-size: 3rem;
 }
 
 /* Product card */
