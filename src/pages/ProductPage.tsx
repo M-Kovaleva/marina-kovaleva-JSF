@@ -22,7 +22,7 @@ function ProductPage() {
   const { data: product, loading, error } = useFetch<Product>(fetchProduct)
 
   if (loading) return <Loader message="Loading product..." />
-  if (error) return <ErrorMessage message={error} />
+  if (error) return <ErrorMessage message={error} backTo="/" />
   if (!product) return null
 
   return (
