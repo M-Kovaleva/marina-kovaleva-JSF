@@ -62,9 +62,7 @@ function Navbar() {
 
   return (
     <header>
-      <nav
-        className="navbar navbar-expand-lg navbar-dark"
-      >
+      <nav className="navbar navbar-expand-lg navbar-dark">
         <div className="container-fluid py-0">
           <Link to="/" className="navbar-brand">
             <img src={logo} alt="MODO" />

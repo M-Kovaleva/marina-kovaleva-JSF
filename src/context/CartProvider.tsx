@@ -31,13 +31,13 @@ export function CartProvider({ children }: { children: ReactNode }) {
       // Storage is full or blocked: the cart still works for this visit
     }
   }, [items])
-  
-/**
- * Adds a product to the cart. If it's already there, increases its quantity by 1
- * Shows a toast message confirming the action
- *
- * @param product - The product to add
- */
+
+  /**
+   * Adds a product to the cart. If it's already there, increases its quantity by 1
+   * Shows a toast message confirming the action
+   *
+   * @param product - The product to add
+   */
   function addToCart(product: Product) {
     setItems((prev) => {
       const existing = prev.find((item) => item.product.id === product.id)
@@ -51,12 +51,12 @@ export function CartProvider({ children }: { children: ReactNode }) {
     setToastMessage(`${product.title} added to cart`)
   }
 
-/**
- * Removes a product from the cart completely, regardless of its quantity
- * Shows a toast message confirming the removal
- *
- * @param productId - The id of the product to remove
- */
+  /**
+   * Removes a product from the cart completely, regardless of its quantity
+   * Shows a toast message confirming the removal
+   *
+   * @param productId - The id of the product to remove
+   */
   function removeFromCart(productId: string) {
     const removed = items.find((item) => item.product.id === productId)
     setItems((prev) => prev.filter((item) => item.product.id !== productId))
@@ -65,24 +65,24 @@ export function CartProvider({ children }: { children: ReactNode }) {
     }
   }
 
-/**
- * Sets the quantity of a product already in the cart
- *
- * @param productId - The id of the product to update
- * @param quantity - The new quantity
- */
+  /**
+   * Sets the quantity of a product already in the cart
+   *
+   * @param productId - The id of the product to update
+   * @param quantity - The new quantity
+   */
   function updateQuantity(productId: string, quantity: number) {
     setItems((prev) =>
       prev.map((item) => (item.product.id === productId ? { ...item, quantity } : item))
     )
   }
 
-/** Empties the cart entirely. Used after a successful checkout. */
+  /** Empties the cart entirely. Used after a successful checkout. */
   const clearCart = useCallback(() => {
     setItems([])
   }, [])
 
-/** Hides the current toast message. */
+  /** Hides the current toast message. */
   function clearToast() {
     setToastMessage(null)
   }
