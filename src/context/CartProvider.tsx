@@ -6,16 +6,30 @@ import { CartContext } from './CartContext'
 
 const STORAGE_KEY = 'modo-cart'
 
+/**
+ * Reads the saved cart from localStorage.
+ * Returns an empty cart if storage is unavailable or the saved data is broken.
+ */
+function loadCart(): CartItem[] {
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY)
+    const parsed: unknown = saved ? JSON.parse(saved) : []
+    return Array.isArray(parsed) ? parsed : []
+  } catch {
+    return []
+  }
+}
 
 export function CartProvider({ children }: { children: ReactNode }) {
-  const [items, setItems] = useState<CartItem[]>(() => {
-    const saved = localStorage.getItem(STORAGE_KEY)
-    return saved ? JSON.parse(saved) : []
-  })
+  const [items, setItems] = useState<CartItem[]>(loadCart)
   const [toastMessage, setToastMessage] = useState<string | null>(null)
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(items))
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(items))
+    } catch {
+      // Storage is full or blocked: the cart still works for this visit
+    }
   }, [items])
   
 /**
