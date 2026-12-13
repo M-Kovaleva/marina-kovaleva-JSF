@@ -1,6 +1,10 @@
 # Modo — Online Gift Shop
  
 Exclusive Gifts Shop: a front-end e-commerce interface for an online store selling exclusive gifts.
+
+## Screenshot
+
+![Modo: the catalog on desktop and a product page on mobile](./public/modo-readme.webp)
  
 ## Links
  
