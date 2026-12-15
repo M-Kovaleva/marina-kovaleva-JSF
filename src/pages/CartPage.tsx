@@ -70,11 +70,11 @@ function CartPage() {
 
                 <button
                   type="button"
-                  className="btn-close-custom text-danger"
+                  className="btn-close-custom btn-remove"
                   onClick={() => removeFromCart(item.product.id)}
                   aria-label={`Remove ${item.product.title} from cart`}
                 >
-                  <i className="bi bi-trash nav-icon"></i>
+                  <i className="bi bi-trash3" aria-hidden="true"></i>
                 </button>
               </div>
             </div>

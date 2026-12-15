@@ -90,6 +90,22 @@ header .navbar-nav {
   color: var(--bs-body-color);
 }
 
+.btn-remove {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  font-size: 1.125rem;
+  color: var(--bs-secondary-color);
+  transition: color 0.2s ease;
+}
+
+.btn-remove:hover,
+.btn-remove:focus-visible {
+  color: var(--accent-red);
+}
+
 /* Layout */
 .container,
 .container-fluid {
